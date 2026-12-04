@@ -42,7 +42,7 @@ ON FINISH OR STOP: set the log's Status to done, stopped, or blocked and fill in
 ---
 
 ## Context (read first)
-- docs/DECISIONS.md, D7 (why we're migrating)
+- docs/specs/payments/fetch-client.md#decisions (why we're migrating)
 - src/core/fetchClient.ts (the target API)
 ````
 
