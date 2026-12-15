@@ -30,7 +30,11 @@ If the review asks for changes, run the checks again after them and update **Res
 
 If the records aren't in the repo that has the branch (a workspace with its records at the root), the spec can't merge with the code. Add both edits once the user says the merge request has merged.
 
-## 2. Draft the merge request
+## 2. Check blast radius when risk reaches beyond the diff
+
+Before drafting the merge request, check whether this branch changed shared code, cross-area contracts, database schemas, auth, or tricky state. If it did, suggest running `/blast-radius` on the branch diff first to test for hidden breakage before review. Skip this for isolated changes.
+
+## 3. Draft the merge request
 
 Draft it in the chat for the user to open. Don't open it yourself.
 

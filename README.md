@@ -24,7 +24,8 @@ skill names must be unique across categories (`link.sh` stops if they aren't).
 
 | Skill | Use it to |
 |---|---|
-| `plan-project` | Set up a project and its areas (services or workstreams), and list each area's specs in build order (manual: `/plan-project`) |
+| `plan-architecture` | Design or revise system architecture, component ownership, cross-area contracts, and stack in `ARCHITECTURE.md` (manual: `/plan-architecture`) |
+| `plan-project` | Set up a project and its areas (services or workstreams), list each area's specs in build order, and group cross-area milestones in `ROADMAP.md` (manual: `/plan-project`) |
 | `plan-feature` | Turn one feature into a spec: goal, done-when checks, decisions, session-sized tasks (manual: `/plan-feature`) |
 | `next-task` | Do one task per session: catch up, plan, do, verify, checkpoint |
 | `ketchup` | Start a session: read the records and git, report where things stand |
@@ -78,6 +79,8 @@ The project skills look for records in one folder: `./` if `./STATUS.md` exists
 
 ```
 STATUS.md         # project: now, next, blockers
+ARCHITECTURE.md   # current system map: components, data ownership, boundaries, stack, decisions (optional)
+ROADMAP.md        # cross-area milestones pointing to <area>/<feature> specs (optional)
 specs/<area>/     # one folder per service or workstream
   area.md         # what the area owns, and its specs in build order
   <feature>.md    # one spec: one feature, one branch, one merge request;

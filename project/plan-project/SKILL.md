@@ -1,6 +1,6 @@
 ---
 name: plan-project
-description: Use when the user wants to set up a project's records, split a project into areas (services or workstreams), decide which specs an area needs and in what order, or move old specs and roadmaps into area folders.
+description: Use when the user wants to set up project records, split a project into areas, list each area's specs in build order, group specs into cross-area milestones, or move old specs into area folders. Not for designing system architecture (use plan-architecture).
 disable-model-invocation: true
 ---
 
@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 ## Overview
 
-Plan the two top levels of a project: the project itself and its areas. For each area, write down what it owns and which specs it needs, in build order. This skill writes STATUS.md and the area files. It doesn't write specs, which is `plan-feature`'s job, and it doesn't write code.
+Plan the two top levels of a project: the project itself and its areas. For each area, write down what it owns and which specs it needs, in build order. When a project spans several areas or has release targets, group specs into cross-area milestones in `ROADMAP.md`. This skill writes `STATUS.md`, `ROADMAP.md` (when needed), and the area files. It does not design system architecture (`plan-architecture`), write specs (`plan-feature`), or write code.
 
 ## The levels
 
@@ -33,15 +33,17 @@ Same rule as `ketchup`: `./STATUS.md` → records folder is `.`; else `./docs/ST
 
 ## Steps
 
-1. **Read first.** Read STATUS.md, the area files in `specs/`, and the layout of the code (`repos/`, top-level folders, services). Read any brief or team document the user points to. If specs sit directly in `specs/`, or `notes/*-roadmap.md` files exist, read `references/moving.md` and offer to move them first.
-2. **Ask what's missing.** Ask in one message if most of it is clear, or one question per message if it's vague. Cover:
+1. **Read first.** Read `STATUS.md`, `ARCHITECTURE.md`, `ROADMAP.md`, the area files in `specs/`, and the layout of the code (`repos/`, top-level folders, services). Read any brief or team document the user points to. If specs sit directly in `specs/`, or `notes/*-roadmap.md` files exist, read `references/moving.md` and offer to move them first. If the project is greenfield or spans several areas, has no `ARCHITECTURE.md`, and its stack or component boundaries are still unsettled, suggest running `/plan-architecture` first and ask whether to proceed anyway.
+2. **Ask what's missing.** Ask in one message if most of it is clear, or one question per message if it is vague. Cover:
    - What the project is for, and who uses it.
    - Its parts: services, repos, or workstreams, and which of them this project builds.
+   - Any release milestones or v1 scope cuts, if the project spans several areas or has target dates.
    - Who owns which part, and any deadlines, only if the user wants them tracked.
-3. **Propose the areas.** For each area, give its name, one sentence about what it owns, and its repo or folder. Label your guesses as guesses. Wait for the user to confirm.
+3. **Propose the areas.** If `ARCHITECTURE.md` exists, start from its components table so areas match component ownership. For each area, give its name, one sentence about what it owns, and its repo or folder. Label your guesses as guesses. Wait for the user to confirm.
 4. **List each area's specs.** Read `references/splitting.md`. Write one line per spec, in build order, with `Needs:` where a spec must wait for another. Make the first feature spec a tracer bullet. Show the list and wait for the user to confirm.
-5. **Write the area files** from `references/area-template.md`. If you created STATUS.md, put the areas and the first spec to plan under **Now**.
-6. **Hand off.** Run the `progress` script and show the board. Suggest `/plan-feature` for the first spec, ideally in a fresh session.
+5. **Write the area files** from `references/area-template.md`. If you created `STATUS.md`, put the areas and the first spec to plan under **Now**. If `ARCHITECTURE.md` exists, update its **Maps to area** column to match the new area folders.
+6. **Write cross-area milestones (when needed).** If the project spans several areas or has explicit release targets (such as MVP, v1, v2), write `ROADMAP.md` from `references/roadmap-template.md`, grouping `<area>/<feature>` specs into milestones and listing cut or later items. Skip `ROADMAP.md` for a single-area project with no release phases.
+7. **Hand off.** Run the `progress` script and show the board. Suggest `/plan-feature` for the first spec, ideally in a fresh session.
 
 ## Common mistakes
 
@@ -50,5 +52,6 @@ Same rule as `ketchup`: `./STATUS.md` → records folder is `.`; else `./docs/ST
 - One area per spec. An area holds several specs.
 - An area for a service another team owns.
 - Moving files before the user confirms the areas.
+- Putting `- [ ]` checkboxes, task lists, or spec status into `ROADMAP.md`. `ROADMAP.md` only groups `<area>/<feature>` IDs into milestones. `progress` computes status from the specs.
 
 Do not commit; the user commits.
