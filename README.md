@@ -55,9 +55,13 @@ skill names must be unique across categories (`link.sh` stops if they aren't).
 `how`, `blast-radius`, and `unslop` are adapted from
 [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT).
 
-**design/**: `impeccable` for frontend and UI design; `apple-design` for Apple-style
+**design/**: `impeccable` for frontend and UI design, `apple-design` for Apple-style
 motion, materials and typography on the web (from
-[emilkowalski/skills](https://github.com/emilkowalski/skills), MIT).
+[emilkowalski/skills](https://github.com/emilkowalski/skills), MIT), `baseline-ui`
+for fast UI cleanup, `fixing-accessibility` for HTML accessibility fixes,
+`fixing-motion-performance` for animation performance fixes, and
+`web-design-guidelines` for Web Interface Guidelines audits (from
+[vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines)).
 
 **learning/**: `socratic-tutor` teaches a topic by asking questions, tracks your level
 per subskill, and drills you to mastery (from
