@@ -35,6 +35,14 @@ A wide refactor is one mechanical change that reaches many callers at once, such
 
 Put these steps in a spec of their own, or make them the first tasks of the spec that needs the change.
 
+## 6. Spikes for unverified unknowns
+
+When a spec depends on an unverified technical question (such as a library limit, an external API behavior, or a latency budget), do not guess and bury the experiment inside a feature branch. Run a time-boxed spike first:
+
+1. State the exact question to answer and the time box (for example, 1 to 2 hours).
+2. Test it with the smallest throwaway script or prototype that runs the real thing. Do not merge spike code into a feature branch.
+3. Write the findings to `notes/<topic>.md`, record the resulting choice with `record-decision`, and update `ARCHITECTURE.md` if it exists. Then plan or start the spec.
+
 ## Splitting an existing spec
 
 Add the new specs to the area file first, then sort the spec's tasks into them. Move each task, ticked or not, to the spec it belongs to, with its `@owner` and `(blocked: reason)`. Copy the old `Due:` line to each new spec, unless the user gives a different date. A new spec with only ticked tasks still gets a file, so `progress` shows it as done. Ask the user before you delete or rename the old file, because its branch may still be open.
