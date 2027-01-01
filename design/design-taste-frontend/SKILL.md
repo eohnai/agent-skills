@@ -1,9 +1,6 @@
 ---
 name: design-taste-frontend
-description: >-
-  Design, build or critique distinctive websites, landing pages, product pages, portfolios
-  and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI.
-  Includes brief-specific art direction, plain language and a local responsive browser check.
+description: Use when the user wants a new website, landing page, product page, or portfolio designed, or an existing one redesigned with a distinctive look; not for critiques, small improvements, or app screens (use impeccable)
 hooks:
   Stop:
     - hooks:

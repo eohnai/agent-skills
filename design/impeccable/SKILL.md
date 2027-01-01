@@ -1,6 +1,6 @@
 ---
 name: impeccable
-description: Use when the user wants a frontend interface such as a page, dashboard, component, form, or native iOS/Android screen designed, critiqued, or improved, including layout, type, color, motion, UX copy, or accessibility; not for backend-only work
+description: Use when the user wants an existing page critiqued or improved, or a dashboard, component, form, or native iOS/Android screen designed, including layout, type, color, motion, UX copy, or accessibility; not for new websites (use design-taste-frontend) or backend-only work
 version: 4.13.24
 user-invocable: true
 argument-hint: "[shape · audit|critique · animate|bolder|colorize|delight|layout|overdrive|quieter|typeset · adapt|clarify|distill · harden|onboard|optimize|polish · init|document|extract|live|generate] [target]"
