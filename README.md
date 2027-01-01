@@ -56,11 +56,12 @@ skill names must be unique across categories (`link.sh` stops if they aren't).
 `how`, `blast-radius`, and `unslop` are adapted from
 [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT).
 
-**design/**: `impeccable` for frontend and UI design, `apple-design` for Apple-style
-motion, materials and typography on the web (from
-[emilkowalski/skills](https://github.com/emilkowalski/skills), MIT), `baseline-ui`
-for fast UI cleanup, `fixing-accessibility` for HTML accessibility fixes,
-`fixing-motion-performance` for animation performance fixes, and
+**design/**: `impeccable` for frontend, iOS, and Android UI design, `apple-design` for
+reviewing iOS and macOS screens against Apple's Human Interface Guidelines (manual:
+`/apple-design`; the `plugin/` version of
+[dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill), MIT, which leaves
+out Apple's own guideline text), `baseline-ui` for fast UI cleanup,
+`fixing-accessibility` for HTML accessibility fixes, `fixing-motion-performance` for animation performance fixes, and
 `web-design-guidelines` for Web Interface Guidelines audits (from
 [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines)).
 
