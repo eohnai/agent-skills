@@ -56,13 +56,18 @@ skill names must be unique across categories (`link.sh` stops if they aren't).
 `how`, `blast-radius`, and `unslop` are adapted from
 [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT).
 
-**design/**: `impeccable` for frontend and UI design, `apple-design` for Apple-style
-motion, materials and typography on the web (from
-[emilkowalski/skills](https://github.com/emilkowalski/skills), MIT), `baseline-ui`
-for fast UI cleanup, `fixing-accessibility` for HTML accessibility fixes,
-`fixing-motion-performance` for animation performance fixes, and
-`web-design-guidelines` for Web Interface Guidelines audits (from
-[vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines)).
+**design/**: designing and reviewing websites and apps
+
+| Skill | Use it to |
+|---|---|
+| `design-taste-frontend` | Design a new website, landing page, or portfolio, or fully redesign one (from [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), MIT) |
+| `impeccable` | Critique or improve an existing page, or design dashboards, components, and iOS or Android screens (from [pbakaus/impeccable](https://github.com/pbakaus/impeccable), Apache 2.0) |
+| `mobile-native` | Fix how a website feels on a phone: input zoom, stuck hover, notch, screen height (from [emilkowalski/skills](https://github.com/emilkowalski/skills), MIT) |
+| `apple-design` | Review iOS and macOS screens against Apple's Human Interface Guidelines (manual: `/apple-design`; from [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill), MIT, `plugin/` version without Apple's guideline text) |
+| `baseline-ui` | Clean up UI code quickly |
+| `fixing-accessibility` | Fix HTML accessibility problems |
+| `fixing-motion-performance` | Fix slow or stuttering web animations |
+| `web-design-guidelines` | Audit a site against the Web Interface Guidelines (from [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines)) |
 
 **learning/**: `socratic-tutor` teaches a topic by asking questions, tracks your level
 per subskill, and drills you to mastery (from
